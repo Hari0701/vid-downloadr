@@ -80,5 +80,6 @@ for label in ["YouTube", "Instagram", "X", "Pinterest", "+1000 via yt-dlp"]:
 # Footer strip.
 draw.text((LEFT, 574), "MIT licensed · github.com/Hari0701/vid-downloadr", font=font(20), fill=(96, 103, 122))
 
-img.save("/Users/hariharan/hari/projects/vid-downloadr/.github/social-preview.png", optimize=True)
+import os
+img.save(os.path.join(os.path.dirname(__file__), "social-preview.png"), optimize=True)
 print("written")
